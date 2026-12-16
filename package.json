@@ -1,0 +1,25 @@
+{
+  "name": "projeto-integrador-main",
+  "version": "1.0.0",
+  "description": "Site que audita a segurança de repositórios do GitHub e explica cada problema em português simples. É o Projeto Integrador do curso de Desenvolvimento Full Stack do Senac.",
+  "main": "server.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoeRuas/Projeto-Integrador.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JoeRuas/Projeto-Integrador/issues"
+  },
+  "homepage": "https://github.com/JoeRuas/Projeto-Integrador#readme"
+}
